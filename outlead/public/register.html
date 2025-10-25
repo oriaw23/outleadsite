@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="he">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OutLead - הרשמה</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>OutLead - הרשמה</h1>
+    </header>
+    <main>
+        <form id="signupForm">
+            <label>שם מלא:</label>
+            <input type="text" name="name" required>
+
+            <label>דוא״ל:</label>
+            <input type="email" name="email" required>
+
+            <label>סוג משתמש:</label>
+            <select name="type">
+                <option value="business">עסק</option>
+                <option value="marketer">משווק</option>
+            </select>
+
+            <button type="submit">הרשמה</button>
+        </form>
+
+        <p id="message"></p>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
